@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <!-- head içərisinə əlavə edin -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.5.0/css/flag-icons.min.css">
+
+    <title>navbarmenu</title>
+</head>
+
+<body>
+    <header>
+        <div class="mobil">
+            <div class="logo">
+                <img src="img/logo.png" alt="" style="width: 120px; height: 70px;">
+            </div>
+            <div class="menu-bar">
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </div>
+            <div class="navbarmenu" id="navmenu">
+                <span><i class="fa-solid fa-xmark" onclick="closemenu()"></i></span>
+                <div class="orta">
+                    <img src="img/logo.png" alt="" srcset="" style="width: 120px; height: 70px;">
+                    <ul>
+                        <li><a href="">Şirkət</a></li>
+                        <li><a href="">Müştəri Rəyləri</a></li>
+                        <li><a href="">Turlar</a></li>
+                        <li><a href="">Xidmətlər</a></li>
+                        <li><a href="">Əməkdaşlıq</a></li>
+                        <li><a href="">Azərbaycanı Kəşf Et</a></li>
+                        <li><a href="">Əlaqə</a></li>
+                        <li class="qiymet-t-a"><a href="">Qiymət təklifi al</a></li>
+                    </ul>
+                    <div class="social-media">
+                        <div>
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </div>
+                        <div>
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <div>
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+                        <div>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <div class="lang">
+                        <span class="fi fi-az"></span>Az
+                        <span class="fi fi-ru"></span>Ru
+                        <span class="fi fi-kg"></span>Kg
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            let navmenu = document.getElementById('navmenu');
+
+            function openmenu() {
+                navmenu.style.right = '0'
+            }
+
+            function closemenu() {
+                navmenu.style.right = '-100%'
+            }
+        </script>
+    </header>
+</body>
+
+</html>
